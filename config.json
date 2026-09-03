@@ -1,0 +1,56 @@
+{
+  "theme": {
+    "name": "Default Dark",
+    "primary_color": "#8a2be2",
+    "secondary_color": "#c71585",
+    "accent_color": "#00d4ff",
+    "bg_dark": "#0a0e1a",
+    "bg_card": "rgba(18, 25, 45, 200)",
+    "text_primary": "#f0f0ff",
+    "text_secondary": "#a0a0c0"
+  },
+  "wallpaper": {
+    "current": "/usr/share/realsoft/wallpapers/default.png",
+    "mode": "stretch",
+    "available": [
+      "/usr/share/realsoft/wallpapers/default.png",
+      "/usr/share/realsoft/wallpapers/nature.jpg",
+      "/usr/share/realsoft/wallpapers/dark_tech.png",
+      "/usr/share/realsoft/wallpapers/neon.png"
+    ],
+    "login_background": "/usr/share/realsoft/wallpapers/login.jpg"
+  },
+  "login": {
+    "show_logo": true,
+    "logo_text": "REALSOFT",
+    "subtitle_text": "Ambiente Seguro Debian",
+    "blur_background": true,
+    "blur_radius": 15,
+    "card_opacity": 180
+  },
+  "sound": {
+    "volume": 75,
+    "muted": false,
+    "output_device": "default",
+    "input_device": "default"
+  },
+  "display": {
+    "brightness": 100,
+    "resolution": "1920x1080",
+    "refresh_rate": 60
+  },
+  "power": {
+    "screen_off_minutes": 10,
+    "sleep_minutes": 30,
+    "suspend_on_lid_close": true,
+    "auto_shutdown_hours": 0
+  },
+  "taskbar": {
+    "position": "bottom",
+    "height": 50,
+    "opacity": 220,
+    "show_clock": true,
+    "show_power_button": true
+  },
+  "language": "pt_BR"
+}
